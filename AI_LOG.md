@@ -1,6 +1,4 @@
-# AI_LOG.md
 
-Fill this in truthfully using the AI tools you actually used. Edit the examples below to match your real work; do not claim you wrote or tested something that you did not.
 
 ## Five key prompts and what I did with the output
 
@@ -12,11 +10,3 @@ Fill this in truthfully using the AI tools you actually used. Edit the examples 
 | 4 | Help me add search, filtering, sorting and favourites. | JavaScript interaction examples. | I need to test each feature and make changes I understand. |
 | 5 | Help me make the site responsive and accessible. | CSS layout and accessibility ideas. | I need to test keyboard access and Lighthouse. |
 
-## One AI mistake or unhelpful suggestion
-Write one real example from your experience. Explain how you noticed it was wrong and what you did instead. Do not invent an incident.
-
-## One part I personally wrote or rewrote
-Describe a real code section or content change you personally made, why you changed it, and how you tested it.
-
-## Reflection
-Explain what you learned, what AI helped with, and what you still understand or need to practise.
