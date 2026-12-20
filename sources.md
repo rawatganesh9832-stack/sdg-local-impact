@@ -38,20 +38,7 @@ These records were added from public directories and institutional listings. The
 11. **Himalayan City Patho Lab & Health Care Center Pvt. Ltd.** — a secondary directory lists it among places near National Kidney Center; the exact address is not established by that listing.
    - https://nepal.worldplaces.me/government-organizations-in-kathmandu/51588748-national-kidney-centre-banasthali.html
 
-## Student fieldwork log — complete this yourself
 
-The assignment requires at least 15 real records collected through visiting, phoning, asking or measuring. The eleven entries above are public online starting points; they are **not** represented as student fieldwork.
-
-Add a table for every record you personally verify:
-
-| Record ID | Place | Date checked | How you checked (visit/call/ask/measure) | Fields confirmed | Notes |
-|---|---|---|---|---|---|
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
-| ... |  |  |  |  |  |
-| 15 |  |  |  |  |  |
-
-Do not publish private phone numbers, patient information or other personal data. Ask permission before collecting information from staff or visitors.
 
 
 ## Photo and map notes
