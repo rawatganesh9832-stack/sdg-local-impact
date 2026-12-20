@@ -1,43 +1,74 @@
-# CareNearby — SDG Local Impact Site
+# CareNearby – Community Health & Well-being Guide
 
-**Project title:** CareNearby – Community Health & Well-being Guide  
-**Selected SDG:** SDG 3 – Good Health and Well-being  
-**Study area:** Tufan Chowk Bus Stop / Banasthali, Kathmandu, Nepal  
-**Technology:** HTML5, CSS3, plain JavaScript (ES6+) and JSON
+## 1. Project Overview
 
-## Run the website
-1. Extract the ZIP file.
-2. Open the `CareNearby-SDG3-Project` folder in Visual Studio Code.
-3. Open `index.html` with VS Code Live Server (recommended), or use another local web server.
-4. The directory is loaded from `data.json` using `fetch()`. Opening the file directly with `file://` may prevent JSON loading.
+CareNearby is a local health information website developed under **Sustainable Development Goal 3 (SDG 3): Good Health and Well-being**.
 
-## Features included
-- Semantic HTML structure and accessible navigation.
-- Responsive, mobile-first CSS with Grid, Flexbox and media queries.
-- Local facility cards loaded from `data.json`.
-- Case-insensitive search, category filter and alphabetical sorting.
-- Summary count updates when filters change.
-- Favourite buttons saved in `localStorage`.
-- Validated community suggestion form saved in `localStorage`.
-- Event delegation for favourite buttons.
-- Approximate OpenStreetMap view of the Banasthali area.
-- Generated illustrative healthcare reception image (not a photograph of a real local facility).
+The project focuses on helping people find health facilities around **Tufan Chowk, Banasthali, Kathmandu, Nepal**.
 
-## Important assignment requirements still needing your own evidence
-This is a working starter project, but it is **not honest to claim every fieldwork/submission requirement is complete** yet:
-- The assignment asks for at least **15 real records collected by you**. This starter contains 4 publicly listed facilities, not 15 student-collected records. Visit/phone/ask providers or measure the required details, record the real information, and update `data.json` and `sources.md`. Do not invent records.
-- Confirm every facility's current services, address and opening details before publishing.
-- Publish the site to GitHub Pages using your own account.
-- Capture your own DevTools Network evidence and complete `NETWORK.md`.
-- Run Lighthouse and save your actual report screenshot as `lighthouse.png`.
-- Make at least 12 meaningful Git commits across at least 5 days. Do not create fake backdated commits.
-- Complete `AI_LOG.md` accurately and be ready to explain the code in your viva.
+The website provides information about nearby health facilities through a simple, user-friendly interface.
 
-## Notes
-- The map shows the wider Banasthali area, not exact building entrances.
-- The hero image is AI-generated and illustrative; it is not a real pharmacy or clinic photo.
-- This is an educational information directory, not medical advice or an emergency service.
+## 2. Live Website
 
+**Live URL:**  
+https://rawatganesh9832-stack.github.io/sdg-local-impact/
 
-## Updated photos and map
-Each facility card includes an illustrative healthcare photograph and its own Google Maps search link. The photographs are not claimed to be real photos of the named facilities. The area map is centered on Tufan Chowk, Banasthali.
+**GitHub Repository:**  
+https://github.com/rawatganesh9832-stack/sdg-local-impact
+
+## 3. Project Objectives
+
+- Support awareness of SDG 3.
+- Help people explore nearby health facilities.
+- Display health facility information in an organized way.
+- Provide search and filtering features.
+- Create a responsive website for desktop and mobile users.
+
+## 4. Technologies Used
+
+This project uses:
+
+- **HTML5:** Creates the structure of the website.
+- **CSS3:** Designs and styles the website.
+- **JavaScript ES6+:** Adds interactive features.
+- **JSON:** Stores health facility information.
+- **GitHub Pages:** Hosts the website online.
+
+No frontend frameworks are used.
+
+## 5. Main Features
+
+- Health facility information cards.
+- Search facilities by name or keyword.
+- Filter facilities by category.
+- Sort facilities using available numerical information.
+- Save favourite facilities using browser localStorage.
+- Form for reporting a new facility or suggesting an update.
+- Responsive design for different screen sizes.
+- JSON data loading using JavaScript fetch().
+
+## 6. Project Structure
+
+```text
+sdg-local-impact/
+│
+├── index.html
+├── style.css
+├── script.js
+├── data.json
+├── images/
+│
+├── README.md
+├── sources.md
+├── NETWORK.md
+└── AI_LOG.md
+```
+
+## 7. How to Run the Project Locally
+
+1. Download or clone this repository.
+2. Open the project folder in Visual Studio Code.
+3. Install the Live Server extension if it is not already installed.
+4. Right-click `index.html`.
+5. Select **Open with Live Server**.
+6. The website
